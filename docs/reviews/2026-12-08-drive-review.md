@@ -97,7 +97,7 @@ The Social Media Strategy states that no Calibre posts, ads or outreach are auth
 ## Before anything reaches the agency
 
 **Pull from the pack:**
-- the fonts folder (Fraunces and IBM Plex Sans are Daftar faces);
+- the fonts folder (Fraunces and the Latin IBM Plex Sans, both from the Daftar design-system bundle; neither is a Calibre face);
 - the Talk Track;
 - the Walkthrough document;
 - both Master Book v0.2 files;
@@ -143,4 +143,4 @@ Note: the Drive copy of *Calibre Verdict Executive Briefing.pptx* in 00_Inbox sh
 
 ## Corrections to this review's own yardstick
 
-IBM Plex Sans Arabic is Calibre's Arabic face (`brand/HANDBOOK.html` §06). Only IBM Plex Sans (Latin) and IBM Plex Mono are Daftar faces. One reviewer flagged the brand playbook's Arabic face in error.
+IBM Plex Sans Arabic is Calibre's Arabic face (`brand/HANDBOOK.html` §06). The reference sheet used for this review listed "IBM Plex" as banned without separating it, and one reviewer flagged the brand playbook's Arabic face in error; the register is corrected. The Latin IBM Plex Sans file in the agency pack comes from the Daftar design-system bundle and is not a Calibre face.
